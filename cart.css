@@ -1,0 +1,656 @@
+/* ================================================
+   WOOCOMMERCE CART — EXACT DARK THEME
+   Paste in: Appearance → Customize → Additional CSS
+   ================================================ */
+
+/* === PAGE BACKGROUND === */
+body.woocommerce-cart,
+body.woocommerce-cart #page,
+body.woocommerce-cart #content,
+body.woocommerce-cart .site-main,
+body.woocommerce-cart #primary,
+body.woocommerce-cart .entry-content,
+body.woocommerce-cart .woocommerce {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* === COLUMN HEADER LABELS === */
+.woocommerce table.shop_table thead tr th,
+.woocommerce table.shop_table.cart thead tr th {
+  background: transparent !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  padding: 0 0 18px 0 !important;
+}
+
+/* === CART ITEM ROW CARD === */
+.woocommerce table.shop_table.cart tbody tr.cart_item {
+  background: #0d1527 !important;
+  border-radius: 14px !important;
+  margin-bottom: 12px !important;
+  border: none !important;
+}
+
+.woocommerce table.shop_table.cart tbody tr.cart_item td:first-child {
+  border-radius: 14px 0 0 14px !important;
+}
+.woocommerce table.shop_table.cart tbody tr.cart_item td:last-child {
+  border-radius: 0 14px 14px 0 !important;
+}
+
+/* === সব td — border-top নেই, background ঠিক === */
+.woocommerce table.shop_table.cart tbody tr.cart_item td {
+  background: #0d1527 !important;
+  border: none !important;
+  border-top: none !important;
+  padding: 22px 18px !important;
+  vertical-align: middle !important;
+  color: #ffffff !important;
+}
+
+/* === TABLE === */
+.woocommerce table.shop_table,
+.woocommerce-cart-form table.shop_table {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  border-collapse: separate !important;
+  border-spacing: 0 12px !important;
+}
+
+/* === REMOVE BUTTON === */
+.woocommerce table.shop_table td.product-remove {
+  padding: 22px 10px 22px 18px !important;
+  width: 40px !important;
+}
+
+.woocommerce table.shop_table td.product-remove a.remove {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 8px !important;
+  background: rgba(220, 50, 50, 0.18) !important;
+  color: #e84040 !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  border: none !important;
+  transition: background 0.2s !important;
+  line-height: 1 !important;
+}
+
+.woocommerce table.shop_table td.product-remove a.remove:hover {
+  background: rgba(220, 50, 50, 0.35) !important;
+  color: #ff5555 !important;
+}
+
+/* === PRODUCT THUMBNAIL === */
+.woocommerce table.shop_table td.product-thumbnail {
+  width: 80px !important;
+  padding: 16px 10px !important;
+}
+
+.woocommerce table.shop_table td.product-thumbnail img {
+  width: 72px !important;
+  height: 72px !important;
+  object-fit: cover !important;
+  border-radius: 12px !important;
+  border: none !important;
+  display: block !important;
+}
+
+/* === PRODUCT NAME === */
+.woocommerce table.shop_table td.product-name {
+  padding: 22px 18px !important;
+}
+
+.woocommerce table.shop_table td.product-name a {
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  line-height: 1.4 !important;
+  display: block !important;
+}
+
+.woocommerce table.shop_table td.product-name a:hover {
+  color: #4f8fff !important;
+}
+
+/* === PRICE === */
+.woocommerce table.shop_table td.product-price {
+  text-align: center !important;
+}
+
+.woocommerce table.shop_table td.product-price .woocommerce-Price-amount {
+  color: #4f8fff !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+/* === QUANTITY === */
+.woocommerce table.shop_table td.product-quantity {
+  text-align: center !important;
+}
+
+.woocommerce .quantity {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
+}
+
+.woocommerce .quantity .qty {
+  background: #0a0f1e !important;
+  border: 1.5px solid #1e2d4a !important;
+  border-left: none !important;
+  border-right: none !important;
+  border-radius: 0 !important;
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+  width: 54px !important;
+  height: 42px !important;
+  padding: 0 !important;
+  -moz-appearance: textfield !important;
+  appearance: textfield !important;
+}
+
+.woocommerce .quantity .qty::-webkit-outer-spin-button,
+.woocommerce .quantity .qty::-webkit-inner-spin-button {
+  -webkit-appearance: none !important;
+}
+
+.woocommerce .quantity .qty:focus {
+  outline: none !important;
+  border-color: #4f8fff !important;
+  box-shadow: none !important;
+}
+
+.woocommerce .quantity button.minus,
+.woocommerce .quantity button.plus,
+.woocommerce .quantity .qty-minus,
+.woocommerce .quantity .qty-plus,
+.woocommerce .quantity .qty-btn-minus,
+.woocommerce .quantity .qty-btn-plus {
+  background: #0a0f1e !important;
+  border: 1.5px solid #1e2d4a !important;
+  color: #ffffff !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  width: 42px !important;
+  height: 28px !important;
+  cursor: pointer !important;
+  transition: background 0.15s !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+}
+
+.woocommerce .quantity button.minus,
+.woocommerce .quantity .qty-minus,
+.woocommerce .quantity .qty-btn-minus {
+  border-radius: 8px 0 0 8px !important;
+}
+
+.woocommerce .quantity button.plus,
+.woocommerce .quantity .qty-plus,
+.woocommerce .quantity .qty-btn-plus {
+  border-radius: 0 8px 8px 0 !important;
+}
+
+.woocommerce .quantity button.minus:hover,
+.woocommerce .quantity button.plus:hover,
+.woocommerce .quantity .qty-btn-minus:hover,
+.woocommerce .quantity .qty-btn-plus:hover {
+  background: #1a2540 !important;
+}
+
+/* === SUBTOTAL === */
+.woocommerce table.shop_table td.product-subtotal {
+  text-align: right !important;
+}
+
+.woocommerce table.shop_table td.product-subtotal .woocommerce-Price-amount {
+  color: #4f8fff !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+}
+
+/* === ACTIONS ROW === */
+.woocommerce table.shop_table tr td.actions {
+  background: #0d1527 !important;
+  border-radius: 14px !important;
+  border: none !important;
+  padding: 22px 20px !important;
+}
+
+/* === COUPON === */
+.woocommerce .coupon {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  float: left !important;
+}
+
+.woocommerce .coupon input#coupon_code {
+  background: #070c18 !important;
+  border: 1.5px solid #1e2d4a !important;
+  border-radius: 10px !important;
+  color: #ffffff !important;
+  font-size: 14px !important;
+  padding: 13px 18px !important;
+  width: 340px !important;
+  transition: border-color 0.2s !important;
+}
+
+.woocommerce .coupon input#coupon_code::placeholder {
+  color: #4a5568 !important;
+}
+
+.woocommerce .coupon input#coupon_code:focus {
+  outline: none !important;
+  border-color: #4f8fff !important;
+}
+
+.woocommerce .coupon button[name="apply_coupon"],
+.woocommerce .coupon .button {
+  background: #0a0f1e !important;
+  color: #ffffff !important;
+  border: 1.5px solid #4f8fff !important;
+  border-radius: 10px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  padding: 13px 28px !important;
+  cursor: pointer !important;
+  transition: background 0.2s !important;
+  white-space: nowrap !important;
+}
+
+.woocommerce .coupon button[name="apply_coupon"]:hover,
+.woocommerce .coupon .button:hover {
+  background: rgba(79,143,255,0.15) !important;
+}
+
+/* === UPDATE CART === */
+.woocommerce button[name="update_cart"],
+.woocommerce input[name="update_cart"] {
+  background: #070c18 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #1e2d4a !important;
+  border-radius: 10px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  padding: 13px 28px !important;
+  cursor: pointer !important;
+  float: right !important;
+  transition: border-color 0.2s !important;
+}
+
+.woocommerce button[name="update_cart"]:hover {
+  border-color: #4f8fff !important;
+  background: #0d1527 !important;
+}
+
+/* ================================================
+   CART TOTALS SIDEBAR
+   ================================================ */
+
+.cart-collaterals,
+.cart-collaterals .cart_totals {
+  background: transparent !important;
+}
+
+.cart_totals {
+  background: #0d1527 !important;
+  border: 1.5px solid #1e2d4a !important;
+  border-radius: 16px !important;
+  padding: 30px 28px !important;
+  float: none !important;
+  width: 100% !important;
+}
+
+.cart_totals h2 {
+  color: #ffffff !important;
+  font-size: 22px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  margin-bottom: 24px !important;
+  margin-top: 0 !important;
+}
+
+.cart_totals table.shop_table {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  border-spacing: 0 !important;
+  width: 100% !important;
+}
+
+.cart_totals table.shop_table th,
+.cart_totals table.shop_table td {
+  background: transparent !important;
+  border: none !important;
+  border-top: 1.5px solid #1a2540 !important;
+  padding: 16px 0 !important;
+  vertical-align: middle !important;
+}
+
+.cart_totals table.shop_table th {
+  color: #ffffff !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+}
+
+.cart_totals table tr.cart-subtotal td .woocommerce-Price-amount {
+  color: #4f8fff !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+}
+
+.cart_totals table tr.order-total th {
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+.cart_totals table tr.order-total td .woocommerce-Price-amount,
+.cart_totals table tr.order-total td strong .woocommerce-Price-amount {
+  color: #4f8fff !important;
+  font-size: 26px !important;
+  font-weight: 800 !important;
+}
+
+/* === CHECKOUT BUTTON === */
+.wc-proceed-to-checkout {
+  margin-top: 20px !important;
+  padding: 0 !important;
+}
+
+.wc-proceed-to-checkout a.checkout-button,
+a.checkout-button {
+  display: block !important;
+  background: #070c18 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #4f8fff !important;
+  border-radius: 12px !important;
+  text-align: center !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  padding: 17px 24px !important;
+  text-decoration: none !important;
+  letter-spacing: 0.02em !important;
+  transition: background 0.2s !important;
+}
+
+.wc-proceed-to-checkout a.checkout-button:hover {
+  background: rgba(79,143,255,0.12) !important;
+  color: #ffffff !important;
+}
+
+/* === ELEMENTOR === */
+.elementor-widget-woocommerce-cart .e-cart__container {
+  background: transparent !important;
+}
+
+.elementor-widget-woocommerce-cart .e-cart__column-start,
+.elementor-widget-woocommerce-cart .e-cart__column-end {
+  background: transparent !important;
+}
+
+.elementor-widget-woocommerce-cart .e-cart-section {
+  background: transparent !important;
+  border: none !important;
+  margin-bottom: 0;
+}
+
+.woocommerce-notices-wrapper .woocommerce-message {
+  background: #0d1527 !important;
+  border-top-color: #4f8fff !important;
+  color: #ffffff !important;
+}
+
+.woocommerce-Price-currencySymbol {
+  color: #4f8fff !important;
+}
+
+.product-subtotal .woocommerce-Price-currencySymbol {
+  font-size: 18px !important;
+}
+
+.cart-collaterals {
+  margin-top: 20px;
+}
+
+.cart-empty.woocommerce-info {
+  background: #0D1527 !important;
+  color: white !important;
+}
+
+.button.wc-backward {
+  background: #0382FF !important;
+  color: white !important;
+}
+
+.button.wc-forward {
+  background: #0382FF !important;
+  color: white !important;
+}
+
+.shop_table.shop_table_responsive.cart.woocommerce-cart-form__contents tbody tr .actions {
+  display: none !important;
+}
+
+/* ================================================
+   RESPONSIVE — TABLET (max 768px)
+   ================================================ */
+@media (max-width: 768px) {
+
+  .woocommerce table.shop_table.cart thead {
+    display: none !important;
+  }
+
+  .woocommerce table.shop_table.cart,
+  .woocommerce table.shop_table.cart tbody,
+  .woocommerce table.shop_table.cart tr,
+  .woocommerce table.shop_table.cart td {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  /* === ১ম card fix — সব tr.cart_item এ একই background === */
+  .woocommerce table.shop_table.cart tbody tr.cart_item,
+  .woocommerce table.shop_table.cart tbody tr.cart_item:first-child,
+  .woocommerce table.shop_table.cart tbody tr:first-of-type {
+    background: #0d1527 !important;
+    position: relative !important;
+    padding: 16px !important;
+    margin-bottom: 14px !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    border-top: none !important;
+  }
+
+  /* সব td — border একদম নেই */
+  .woocommerce table.shop_table.cart tbody tr.cart_item td,
+  .woocommerce table.shop_table.cart tbody tr.cart_item:first-child td,
+  .woocommerce table.shop_table.cart tbody tr:first-of-type td {
+    background: #0d1527 !important;
+    border: none !important;
+    border-top: none !important;
+    padding: 6px 0 !important;
+    border-radius: 0 !important;
+    text-align: left !important;
+  }
+
+  /* rows এর মাঝে gap — border দিয়ে না, margin দিয়ে */
+  .woocommerce table.shop_table.cart tbody tr.cart_item {
+    margin-bottom: 14px !important;
+  }
+
+  /* Remove button উপরে ডানে */
+  .woocommerce table.shop_table td.product-remove {
+    position: absolute !important;
+    top: 14px !important;
+    right: 14px !important;
+    width: auto !important;
+    padding: 0 !important;
+  }
+
+  /* Thumbnail বাম দিকে float */
+  .woocommerce table.shop_table td.product-thumbnail {
+    width: 80px !important;
+    padding: 0 0 10px 0 !important;
+    float: left !important;
+    margin-right: 14px !important;
+  }
+
+  .woocommerce table.shop_table td.product-thumbnail img {
+    width: 70px !important;
+    height: 70px !important;
+  }
+
+  /* Product name */
+  .woocommerce table.shop_table td.product-name {
+    padding: 0 0 6px 0 !important;
+    overflow: hidden !important;
+  }
+
+  .woocommerce table.shop_table td.product-name a {
+    font-size: 15px !important;
+  }
+
+  /* data-title label */
+  .woocommerce table.shop_table td.product-price::before,
+  .woocommerce table.shop_table td.product-quantity::before,
+  .woocommerce table.shop_table td.product-subtotal::before {
+    content: attr(data-title) ": " !important;
+    font-weight: 600 !important;
+    font-size: 12px !important;
+    color: #7a7a9a !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.06em !important;
+    margin-right: 6px !important;
+  }
+
+  .woocommerce table.shop_table td.product-price,
+  .woocommerce table.shop_table td.product-quantity,
+  .woocommerce table.shop_table td.product-subtotal {
+    display: flex !important;
+    align-items: center !important;
+    text-align: left !important;
+    padding: 5px 0 !important;
+    clear: both !important;
+  }
+
+  .woocommerce .quantity {
+    justify-content: flex-start !important;
+  }
+
+  .woocommerce table.shop_table td.product-subtotal {
+    text-align: left !important;
+  }
+
+  /* Coupon full width */
+  .woocommerce .coupon {
+    flex-direction: column !important;
+    float: none !important;
+    width: 100% !important;
+    gap: 10px !important;
+  }
+
+  .woocommerce .coupon input#coupon_code {
+    width: 100% !important;
+  }
+
+  .woocommerce .coupon button[name="apply_coupon"],
+  .woocommerce .coupon .button {
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  /* Update Cart full width */
+  .woocommerce button[name="update_cart"],
+  .woocommerce input[name="update_cart"] {
+    float: none !important;
+    width: 100% !important;
+    margin-top: 10px !important;
+    text-align: center !important;
+  }
+
+  .cart_totals {
+    padding: 22px 18px !important;
+  }
+
+  .cart_totals h2 {
+    font-size: 18px !important;
+  }
+
+  .cart_totals table tr.order-total td .woocommerce-Price-amount,
+  .cart_totals table tr.order-total td strong .woocommerce-Price-amount {
+    font-size: 22px !important;
+  }
+
+  .wc-proceed-to-checkout a.checkout-button {
+    font-size: 15px !important;
+    padding: 15px !important;
+  }
+}
+
+/* ================================================
+   RESPONSIVE — MOBILE (max 480px)
+   ================================================ */
+@media (max-width: 480px) {
+
+  .woocommerce table.shop_table td.product-thumbnail img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  .woocommerce table.shop_table td.product-name a {
+    font-size: 14px !important;
+  }
+
+  .woocommerce .quantity .qty {
+    width: 44px !important;
+    height: 38px !important;
+    font-size: 14px !important;
+  }
+
+  .woocommerce .quantity button.minus,
+  .woocommerce .quantity button.plus,
+  .woocommerce .quantity .qty-btn-minus,
+  .woocommerce .quantity .qty-btn-plus {
+    width: 36px !important;
+    height: 28px !important;
+    font-size: 16px !important;
+  }
+
+  .cart_totals {
+    padding: 18px 14px !important;
+  }
+
+  .cart_totals h2 {
+    font-size: 16px !important;
+  }
+
+  .cart_totals table tr.order-total td .woocommerce-Price-amount,
+  .cart_totals table tr.order-total td strong .woocommerce-Price-amount {
+    font-size: 20px !important;
+  }
+
+  .woocommerce .coupon input#coupon_code {
+    font-size: 13px !important;
+    padding: 11px 14px !important;
+  }
+}

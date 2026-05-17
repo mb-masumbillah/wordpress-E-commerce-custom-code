@@ -1,0 +1,452 @@
+/* =========================
+   GLOBAL DARK FIX (IMPORTANT)
+========================= */
+
+body,
+.woocommerce,
+.woocommerce-page{
+    background: #000 !important;
+    color: #fff !important;
+}
+
+/* Elementor white background kill */
+.elementor-widget-container,
+.woocommerce form,
+.woocommerce div{
+    background: transparent !important;
+}
+
+/* =========================
+   MAIN CHECKOUT CARD
+========================= */
+
+.select2-selection__rendered{
+        background: #111111;
+    border-radius: 10px;
+}
+
+.elementor-widget-woocommerce-checkout-page .select2-container--default .select2-selection--single{
+
+    border-radius: 15px !important;
+}
+
+
+.woocommerce-billing-fields{
+    padding: 20px;
+}
+
+
+.woocommerce-billing-fields  h3{
+    letter-spacing: 3px;
+}
+
+.e-checkout__order_review h3{
+    letter-spacing: 3px;
+}
+
+.e-checkout__container{
+    background: #000 !important;
+    padding: 20px !important;
+}
+
+.e-checkout__column-start,
+.e-checkout__column-end{
+    background: #0b0b0b !important;
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 20px;
+    padding: 20px !important;
+    transition: 0.3s;
+}
+
+.e-checkout__column-start:hover,
+.e-checkout__column-end:hover{
+    border-color: #0582ff;
+    box-shadow: 0 0 25px rgba(5,130,255,0.15);
+}
+
+/* =========================
+   TEXT STYLE FIX
+========================= */
+
+h1,h2,h3,h4,h5,p,label{
+    color: #fff !important;
+}
+
+/* =========================
+   INPUT FIELD PREMIUM STYLE
+========================= */
+
+.woocommerce input,
+.woocommerce select,
+.woocommerce textarea{
+    background: #111 !important;
+    border: 1px solid rgba(255,255,255,0.08) !important;
+    color: #fff !important;
+    border-radius: 12px !important;
+    padding: 12px 14px !important;
+}
+
+.woocommerce input:focus,
+.woocommerce textarea:focus,
+.woocommerce select:focus{
+    border-color: #0582ff !important;
+    box-shadow: 0 0 10px rgba(5,130,255,0.25);
+    outline: none;
+}
+
+/* =========================
+   ORDER BOX RIGHT SIDE
+========================= */
+
+.shop_table{
+    background: #0f0f0f !important;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+.shop_table th,
+.shop_table td{
+    color: #fff !important;
+    padding: 14px !important;
+}
+
+/* Total highlight */
+.order-total td,
+.order-total th{
+    color: #0582ff !important;
+    font-weight: 700;
+}
+
+/* =========================
+   BUTTON PREMIUM FIX
+========================= */
+
+button,
+.button,
+#place_order{
+    background: transparent !important;
+    border: 2px solid #0582ff !important;
+    color: #fff !important;
+    padding: 14px 20px !important;
+    border-radius: 12px !important;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+/* Hover = blue fill */
+button:hover,
+.button:hover,
+#place_order:hover{
+    background: #0582ff !important;
+    color: #fff !important;
+    box-shadow: 0 0 20px rgba(5,130,255,0.4);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   COUPON BOX FIX
+========================= */
+
+.e-coupon-box{
+    background: #0f0f0f !important;
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 14px;
+    padding: 15px;
+}
+
+/* =========================
+   PAYMENT BOX
+========================= */
+
+#payment{
+    background: #0f0f0f !important;
+    border-radius: 14px;
+    padding: 15px;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* =========================
+   REMOVE EXTRA WHITE SPACE
+========================= */
+
+.woocommerce-notices-wrapper{
+    margin: 0 !important;
+}
+
+/* Fix excessive padding areas */
+.col-1,
+.col-2{
+    padding: 0 !important;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px){
+
+    .e-checkout__container{
+        padding: 10px !important;
+    }
+
+    .e-checkout__column-start,
+    .e-checkout__column-end{
+        padding: 14px !important;
+        margin-bottom: 15px;
+    }
+
+    button,
+    .button,
+    #place_order{
+        width: 100% !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   PREMIUM DARK & ELECTRIC BLUE WOOCOMMERCE ORDER PAGE
+   ========================================================================== */
+
+/* মেইন কন্টেইনার এবং ব্যাকগ্রাউন্ড */
+.woocommerce-order {
+    background: #121212 !important; /* Deep Premium Black */
+    color: #ffffff !important;
+    padding: 40px !important;
+    border-radius: 16px !important;
+    border: 1px solid rgba(53, 92, 236, 0.2) !important; /* Subtle Electric Blue Border */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(53, 92, 236, 0.05) !important;
+    margin: 30px auto !important;
+
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif !important;
+}
+
+/* সাকসেস মেসেজ (Thank You Banner) */
+.woocommerce-notice--success {
+    background: green !important ; 
+    color: white !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    font-weight: 700 !important;
+    font-size: 18px !important;
+    margin-bottom: 35px !important;
+    text-align: center !important;
+    border: none !important;
+    box-shadow: 0 0 20px rgba(53, 92, 236, 0.4) !important;
+    letter-spacing: 0.5px;
+}
+
+.woocommerce-notice.woocommerce-notice--success.woocommerce-thankyou-order-received{
+    color: white !IMPORTANT;
+}
+
+
+
+/* অর্ডার ওভারভিউ গ্রিড (Order Details Top Bar) */
+
+
+ul.woocommerce-order-overview {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    gap: 20px !important;
+    background: #1a1a1a !important; /* Slightly lighter black for contrast */
+    padding: 25px !important;
+    border-radius: 12px !important;
+    border: 1px solid #262626 !important;
+    list-style: none !important;
+    margin-left: 0 !important;
+    margin-bottom: 40px !important;
+}
+
+ul.woocommerce-order-overview li {
+    border-right: 1px solid #262626 !important;
+    padding: 5px 15px !important;
+    font-size: 11px !important;
+    color: #8e8e93 !important; /* Muted Grey */
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+}
+
+ul.woocommerce-order-overview li:last-child {
+    border-right: none !important;
+}
+
+ul.woocommerce-order-overview li strong {
+    display: block !important;
+    font-size: 16px !important;
+    color: #ffffff !important;
+    margin-top: 8px !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+}
+
+/* স্পেশাল হাইলাইট কাস্টম টোটাল টেক্সট */
+ul.woocommerce-order-overview li.total strong {
+    color: #355CEC !important; /* Electric Blue for main total */
+    text-shadow: 0 0 10px rgba(53, 92, 236, 0.3);
+}
+
+/* টাইটেল ডিজাইন (Order & Billing Titles) */
+.woocommerce-order h2 {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    margin-bottom: 25px !important;
+    padding-bottom: 10px !important;
+    border-bottom: 1px solid #262626 !important;
+    position: relative;
+}
+
+/* টাইটেলের নিচে একটি ছোট ইলেকট্রিক ব্লু আন্ডারলাইন ইন্ডিকেটর */
+.woocommerce-order h2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 50px;
+    height: 2px;
+    background-color: #355CEC !important;
+    box-shadow: 0 0 8px #355CEC;
+}
+
+/* টেবিল ডিজাইন (Product Details Table) */
+.shop_table.order_details {
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    border: 1px solid #262626 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    margin-bottom: 40px !important;
+    background: #121212 !important;
+}
+
+.shop_table.order_details th {
+    background-color: #1a1a1a !important;
+    color: #8e8e93 !important;
+    font-weight: 600 !important;
+    padding: 18px !important;
+    border-bottom: 1px solid #262626 !important;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.shop_table.order_details td {
+    padding: 18px !important;
+    border-bottom: 1px solid #262626 !important;
+    color: #ffffff !important;
+    background: #141414 !important;
+}
+
+/* প্রোডাক্ট নাম ও লিঙ্ক */
+.product-name a {
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    transition: color 0.2s ease;
+}
+
+.product-name a:hover {
+    color: #355CEC !important; /* Hover করলে ইলেকট্রিক ব্লু হবে */
+}
+
+.product-quantity {
+    background: rgba(53, 92, 236, 0.15) !important;
+    padding: 3px 10px !important;
+    border-radius: 6px !important;
+    font-size: 12px !important;
+    color: #355CEC !important;
+    margin-left: 8px !important;
+    border: 1px solid rgba(53, 92, 236, 0.3) !important;
+}
+
+/* টেবিল ফুটার (Subtotal, Total Section) */
+.shop_table tfoot tr th {
+    background-color: #161616 !important;
+    text-align: left !important;
+    font-weight: 500 !important;
+    color: #8e8e93 !important;
+    border-bottom: 1px solid #262626 !important;
+}
+
+.shop_table tfoot tr td {
+    background-color: #161616 !important;
+    border-bottom: 1px solid #262626 !important;
+}
+
+/* ফাইনাল টোটাল রো এর স্পেশাল স্টাইল */
+.shop_table tfoot tr:last-child th,
+.shop_table tfoot tr:last-child td {
+    background-color: #1a1a1a !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+}
+
+.shop_table tfoot tr:last-child th {
+    color: #ffffff !important;
+}
+
+.shop_table tfoot tr:last-child td .amount {
+    color: #355CEC !important; /* ফাইনাল প্রাইজ ইলেকট্রিক ব্লু */
+    font-size: 20px !important;
+    text-shadow: 0 0 12px rgba(53, 92, 236, 0.4);
+}
+
+/* কাস্টমার ও বিলিং এড্রেস সেকশন */
+.woocommerce-customer-details address {
+    background: #1a1a1a !important;
+    border: 1px solid #262626 !important;
+    border-radius: 12px !important;
+    padding: 25px !important;
+    line-height: 1.8 !important;
+    color: #e5e5ea !important;
+    font-style: normal !important;
+    height: auto !important; /* ফিক্সড হাইট রিমুভড */
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.woocommerce-customer-details--email {
+    margin-top: 15px !important;
+    font-weight: 600 !important;
+    color: #355CEC !important;
+    letter-spacing: 0.5px;
+}
+
+/* পেমেন্ট মেথড ছোট টেক্সট নোটিশ */
+.woocommerce-order > p {
+    color: #8e8e93 !important;
+    font-size: 14px !important;
+    margin-bottom: 25px !important;
+    font-style: italic;
+}
+
+/* রেস্পন্সিভনেস (মোবাইলের জন্য কাস্টমাইজেশন) */
+@media (max-width: 768px) {
+    .woocommerce-order {
+        padding: 20px !important;
+    }
+    ul.woocommerce-order-overview {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 15px !important;
+        padding: 15px !important;
+    }
+    ul.woocommerce-order-overview li {
+        border-right: none !important;
+        border-bottom: 1px solid #262626 !important;
+        padding-bottom: 15px !important;
+        padding-left: 0 !important;
+    }
+    ul.woocommerce-order-overview li:last-child {
+        border-bottom: none !important;
+        padding-bottom: 0 !important;
+    }
+}

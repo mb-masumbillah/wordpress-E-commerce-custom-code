@@ -1,0 +1,655 @@
+
+.woocommerce-account{
+    padding: 0px !important;
+}
+
+
+
+/* =========================
+   PC / Desktop Responsive
+========================= */
+
+@media (min-width: 768px){
+
+    selector .woocommerce-form-login{
+        width: 550px !important;
+        margin: 0 auto !important;
+    }
+
+    selector .woocommerce-form-login .form-row{
+        width: 700px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    selector .woocommerce-form-login input.input-text,
+    selector .woocommerce-form-login .password-input{
+        width: 700px !important;
+        margin: 0 auto !important;
+    }
+
+    selector .woocommerce-form-login__submit{
+        width: fit-content !important;
+        min-width: unset !important;
+        display: block !important;
+        margin: 0 auto !important;
+
+        padding: 20px 50px !important; /* py px */
+        height: auto !important;
+    }
+
+    selector .woocommerce-LostPassword{
+        text-align: center !important;
+    }
+
+}
+
+
+
+
+
+selector .woocommerce > h2 {
+    display: none !important;
+}
+
+selector .woocommerce-form-login{
+    border: none !important;
+    width: 780px !important;
+    margin: 0 auto !important;
+}
+
+selector .woocommerce-page form .form-row label{
+    font-size: 16px !important;
+}
+
+selector .woocommerce-Input{
+    background: #222222 !important;
+    padding: 20px 10px !important;
+    border-radius: 15px !important;
+    color: #888888 !important;
+}
+
+selector .woocommerce-Input:focus{
+    border: none !important;
+}
+
+selector .woocommerce-form-login__submit{
+    width: fit-content !important;
+    min-width: unset !important;
+
+    margin: 0 auto !important;
+    display: block !important;
+
+    padding: 20px 50px !important; /* py px */
+
+    height: auto !important;
+
+    font-size: 16px !important;
+    font-weight: 600 !important;
+
+    color: #fff !important;
+    border: 2px solid transparent !important;
+    border-radius: 80px !important;
+
+    background-image: linear-gradient(#0C0C0C, #0C0C0C), 
+                      linear-gradient(90deg, #8AC5FF, #032BA6) !important;
+  
+    background-origin: border-box !important;
+    background-clip: padding-box, border-box !important;
+
+    cursor: pointer !important;
+}
+ 
+selector .woocommerce form .form-row{
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+}
+
+selector .woocommerce-LostPassword{
+    text-align: center !important;
+    padding: 30px 0;
+}
+
+selector .woocommerce-LostPassword a {
+    color: white !important;
+}
+
+selector .required{
+   display: none !important;
+}
+
+
+
+
+/* Input Focus Border Remove */
+
+selector .woocommerce-form-login input.input-text:focus,
+selector .woocommerce-form-login input.input-text:active,
+selector .woocommerce-form-login input.input-text:focus-visible,
+selector .woocommerce-form-login .password-input input:focus,
+selector .woocommerce-form-login .password-input input:active{
+    outline:none !important;
+    box-shadow:none !important;
+    border-color:inherit !important;
+}
+
+
+
+
+/* Mobile Responsive WooCommerce Login Form */
+
+selector .woocommerce-form-login{
+    width:100% !important;
+    padding:20px !important;
+    border-radius:16px;
+    box-sizing:border-box;
+}
+
+selector .woocommerce-form-login .form-row{
+    width:100%;
+    margin-bottom:15px;
+}
+
+selector .woocommerce-form-login label{
+    font-size:14px;
+    font-weight:500;
+    display:block;
+    margin-bottom:6px;
+}
+
+selector .woocommerce-form-login input.input-text{
+    width:100% !important;
+    height:48px;
+    padding:0 15px;
+    font-size:15px;
+    border-radius:10px;
+    box-sizing:border-box;
+}
+
+selector .woocommerce-form-login .password-input{
+    width:100%;
+    display:block;
+}
+
+selector .woocommerce-form-login .password-input input{
+    width:100% !important;
+}
+
+selector .woocommerce-form-login__rememberme{
+    display:flex !important;
+    align-items:center;
+    gap:8px;
+    font-size:14px;
+}
+
+selector .woocommerce-form-login__submit{
+    width: fit-content !important;
+    padding: 20px 50px !important;
+    height:auto !important;
+    border-radius:80px !important;
+    font-size:16px !important;
+    font-weight:600 !important;
+}
+
+selector .woocommerce-LostPassword{
+    text-align:center;
+    margin-top:15px;
+}
+
+selector .woocommerce-LostPassword a{
+    font-size:14px;
+}
+
+/* Mobile Only */
+@media (max-width:767px){
+
+    selector .woocommerce-form-login{
+        padding:15px !important;
+    }
+
+    selector .woocommerce-form-login input.input-text{
+        height:45px;
+        font-size:14px;
+    }
+
+    selector .woocommerce-form-login__submit{
+    top: 20px;
+        padding:16px 40px !important;
+        font-size:15px;
+        height:auto !important;
+    }
+
+}
+
+
+
+
+
+/* Order Row ke row akare sajano */
+.woocommerce-orders-table__row {
+
+    background: #000; /* Dark background as per your image */
+    color: #fff;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+
+
+.woocommerce-orders-table__cell.woocommerce-orders-table__cell-order-number{
+    border: none !important;
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   WOOCOMMERCE MY ACCOUNT - FINAL PREMIUM BLACK UI
+========================================================= */
+
+.woocommerce-account{
+    background:#000;
+    padding:40px 20px;
+    font-family:'Inter',sans-serif;
+    color:#fff;
+}
+
+/* =========================================================
+   MAIN LAYOUT
+========================================================= */
+
+.woocommerce-account .woocommerce{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.woocommerce-account .woocommerce-MyAccount-navigation{
+    width:280px;
+    background:#0b0b0b;
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:24px;
+    padding:24px;
+    position:sticky;
+    top:20px;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation ul li{
+    margin-bottom:12px;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation ul li a{
+    display:flex;
+    align-items:center;
+    padding:14px 18px;
+    border-radius:14px;
+    background:#111827;
+    color:#d1d5db;
+    text-decoration:none;
+    transition:.3s;
+    font-size:15px;
+    font-weight:500;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation ul li a:hover,
+.woocommerce-account .woocommerce-MyAccount-navigation ul li.is-active a{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:#fff;
+}
+
+/* =========================================================
+   CONTENT AREA
+========================================================= */
+
+.woocommerce-account .woocommerce-MyAccount-content{
+    flex:1;
+    min-width:300px;
+    background:#0b0b0b;
+    border-radius:24px;
+    border:1px solid rgba(255,255,255,0.08);
+    padding:30px;
+}
+
+/* =========================================================
+   TABLE DESIGN
+========================================================= */
+
+
+selector .woocommerce table.shop_table{
+    width:100% !important;
+    table-layout:auto !important;
+    border-collapse:collapse !important;
+    background:#050505 !important;
+    border-radius:20px;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+/* HEADER */
+
+.woocommerce table.shop_table thead{
+    background:#111827;
+}
+
+.woocommerce table.shop_table thead th{
+    color:#fff !important;
+    padding:20px !important;
+    font-size:14px;
+    font-weight:600;
+    border:none !important;
+    text-align:left !important;
+    vertical-align:middle;
+    white-space:nowrap;
+}
+
+/* BODY */
+
+
+
+
+.woocommerce table.shop_table tbody tr{
+    border-top:1px solid rgba(255,255,255,0.06);
+    transition:.3s;
+}
+
+.woocommerce table.shop_table tbody tr:hover{
+    background:#111827;
+}
+
+.woocommerce table.shop_table tbody td{
+    padding:20px !important;
+    color:#f3f4f6 !important;
+    border:none !important;
+    vertical-align:middle !important;
+    font-size:14px;
+    background:transparent !important;
+    text-align:left !important;
+    white-space:normal !important;
+    word-break:normal !important;
+}
+
+/* COLUMN WIDTHS */
+
+.woocommerce table.shop_table th:nth-child(1),
+.woocommerce table.shop_table td:nth-child(1){
+    width:15%;
+}
+
+.woocommerce table.shop_table th:nth-child(2),
+.woocommerce table.shop_table td:nth-child(2){
+    width:20%;
+}
+
+.woocommerce table.shop_table th:nth-child(3),
+.woocommerce table.shop_table td:nth-child(3){
+    width:18%;
+}
+
+.woocommerce table.shop_table th:nth-child(4),
+.woocommerce table.shop_table td:nth-child(4){
+    width:27%;
+}
+
+.woocommerce table.shop_table th:nth-child(5),
+.woocommerce table.shop_table td:nth-child(5){
+    width:20%;
+    text-align:right !important;
+}
+
+/* STATUS */
+
+.woocommerce-orders-table__cell-order-status{
+    color:#22c55e !important;
+    font-weight:600;
+}
+
+/* TOTAL */
+
+.woocommerce-orders-table__cell-order-total{
+    white-space:nowrap !important;
+}
+
+
+
+
+
+
+
+/* ORDER LINK */
+
+.woocommerce-orders-table__cell-order-number a{
+    color:#8b5cf6 !important;
+    font-weight:700;
+    text-decoration:none;
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button{
+    background:linear-gradient(135deg,#2563eb,#7c3aed) !important;
+    color:#fff !important;
+    border:none !important;
+    padding:12px 22px !important;
+    border-radius:12px !important;
+    font-size:14px !important;
+    font-weight:600 !important;
+    transition:.3s;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:100px;
+}
+
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+.woocommerce input.button:hover{
+    transform:translateY(-2px);
+    opacity:.95;
+}
+
+
+
+
+
+/* =========================================================
+   FORMS
+========================================================= */
+
+.woocommerce form .form-row input.input-text,
+.woocommerce form .form-row textarea,
+.woocommerce form .form-row select{
+    background:#111827;
+    border:1px solid rgba(255,255,255,0.08);
+    color:#fff;
+    border-radius:14px;
+    padding:14px 18px;
+}
+
+.woocommerce form .form-row input.input-text:focus,
+.woocommerce form .form-row textarea:focus,
+.woocommerce form .form-row select:focus{
+    border-color:#7c3aed;
+    outline:none;
+    box-shadow:0 0 0 4px rgba(124,58,237,0.15);
+}
+
+/* =========================================================
+   ADDRESS BOX
+========================================================= */
+
+.woocommerce-Address{
+    background:#111827;
+    border-radius:20px;
+    padding:25px;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+/* =========================================================
+   ALERTS
+========================================================= */
+
+.woocommerce-message,
+.woocommerce-info,
+.woocommerce-error{
+    border:none !important;
+    border-radius:16px;
+    padding:18px 24px;
+    color:#fff;
+}
+
+.woocommerce-message{
+    background:#14532d;
+}
+
+.woocommerce-info{
+    background:#1e3a8a;
+}
+
+.woocommerce-error{
+    background:#7f1d1d;
+}
+
+/* =========================================================
+   MOBILE RESPONSIVE
+========================================================= */
+
+@media(max-width:768px){
+
+    .woocommerce-account .woocommerce{
+        flex-direction:column;
+    }
+
+    .woocommerce-account .woocommerce-MyAccount-navigation{
+        width:100%;
+        position:relative;
+        top:0;
+    }
+
+    .woocommerce-account .woocommerce-MyAccount-content{
+        width:100%;
+        padding:20px;
+    }
+
+    .woocommerce table.shop_table,
+    .woocommerce table.shop_table tbody,
+    .woocommerce table.shop_table tr,
+    .woocommerce table.shop_table td{
+        display:block;
+        width:100%;
+    }
+
+    .woocommerce table.shop_table thead{
+        display:none;
+    }
+
+    .woocommerce table.shop_table tbody tr{
+        margin-bottom:20px;
+        border-radius:18px;
+        overflow:hidden;
+        background:#0b0b0b;
+        border:1px solid rgba(255,255,255,0.08);
+    }
+
+    .woocommerce table.shop_table tbody td{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:16px 18px !important;
+        border-bottom:1px solid rgba(255,255,255,0.06) !important;
+        text-align:right !important;
+    }
+
+    .woocommerce table.shop_table tbody td::before{
+        content:attr(data-title);
+        color:#9ca3af;
+        font-weight:600;
+    }
+
+    .woocommerce-orders-table__cell-order-actions{
+        text-align:center !important;
+    }
+
+    .woocommerce a.button{
+        width:100%;
+    }
+}
+
+
+.woocommerce-MyAccount-content p {
+    font-size: 18px;
+}
+
+.woocommerce-MyAccount-content p a{
+    color: #305EEB;
+}
+
+.woocommerce-MyAccount-navigation-link--downloads{
+    display: none !important;
+}
+
+.woocommerce-Address-title.title a {
+    color: #305eeb;
+}  
+
+.select2-selection.select2-selection--single{
+    background: #111827;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+}
+
+.select2-selection.select2-selection--single .select2-selection__rendered{
+    color: white;
+}
+
+.woocommerce-address-fields p{
+    margin-top: 40px;
+}
+
+
+
+fieldset {
+    border: 1px solid #355CEC;
+}
+
+.woocommerce-EditAccountForm.edit-account p .woocommerce-Button.button{
+    margin-top: 40px;
+}
+
+
+.woocommerce-table__product-name.product-name a{
+    color: #355CEC;
+    font-weight: 600;
+    
+}
+
+
+/* login in hole create account "singin" button hide hoye jabe */
+
+body.logged-in .create-account{
+    display: none !important;
+}
